@@ -1,3 +1,9 @@
+# 20.9.2017
+
+* Hakukohdekohtaisen sisällön luonti mahdollista vain lomaketta käyttäviin hakukohteisiin
+* Linkki henkilöpalveluun
+* Lisäkysymysten siirtäminen drag 'n' drop
+
 # 6.9.2017
 
 * Usean hakukohteen tuki
