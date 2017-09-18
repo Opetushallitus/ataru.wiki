@@ -1,5 +1,7 @@
 # 20.9.2017
 
+* Suora linkki hakemukselle
+* Linkki suodatettuun hakemuslistaan
 * Hakukohdekohtaisen sisällön luonti mahdollista vain lomaketta käyttäviin hakukohteisiin
 * Linkki henkilöpalveluun
 * Lisäkysymysten siirtäminen drag 'n' drop
