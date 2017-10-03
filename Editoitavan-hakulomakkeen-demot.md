@@ -1,3 +1,8 @@
+# 4.10.2017
+
+* Hakemusten haku hakijan nimellä
+* Excel sisältää hakukohteiden nimet oidien lisäksi
+
 # 20.9.2017
 
 * Suora linkki hakemukselle
