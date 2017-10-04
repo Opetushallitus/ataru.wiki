@@ -2,6 +2,7 @@
 
 * Hakemusten haku hakijan nimellä
 * Excel sisältää hakukohteiden nimet oidien lisäksi
+* Hakemuksen liitteitä voi muokata 14 (demossa 10) päivää hakuajan päättymisen jälkeen
 
 # 20.9.2017
 
