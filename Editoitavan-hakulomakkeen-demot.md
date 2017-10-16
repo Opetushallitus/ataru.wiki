@@ -1,3 +1,10 @@
+# 18.10.2017
+
+* Hakemuksen tilat ja merkinnät hakukohteittain
+* Hakija näkee hakemuksensa hakuajan päätyttyä
+* Vain yksi hakemus per haku -tuki
+* Kysymysryhmä
+
 # 4.10.2017
 
 * Hakemusten haku hakijan nimellä
