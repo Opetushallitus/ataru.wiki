@@ -1,3 +1,7 @@
+# 31.10.2017
+
+* Täydennyspyyntö ([sähköposti](http://shibboleth2.qa.oph.ware.fi/ryhmasahkoposti-emails/1509456271.57-0.294180094239.eml))
+
 # 18.10.2017
 
 * Hakemuksen tilat ja merkinnät hakukohteittain
