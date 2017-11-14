@@ -3,7 +3,7 @@
 * Muokkauslinkin lähettäminen uudelleen hakijalle
 * Hakemuslistaukselle uusittu layout ja valinnan tila
 * Lomakeosioiden kutistaminen editorinäkymässä
-* Tekstialueen vastauksen kappalejaot
+* Tekstialueen vastauksen kappalejaot ([hakemus](https://testi.virkailija.opintopolku.fi/lomake-editori/applications/search?application-key=1.2.246.562.11.00000000000000005341&term=240989-065T))
 
 # 1.11.2017
 
