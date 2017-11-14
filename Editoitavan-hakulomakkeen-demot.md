@@ -1,6 +1,7 @@
 # 15.11.2017
 
 * Muokkauslinkin lähettäminen uudelleen hakijalle
+* Hakemuslistaukselle uusittu layout ja valinnan tila
 
 # 1.11.2017
 
