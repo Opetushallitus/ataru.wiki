@@ -2,6 +2,7 @@
 
 * Muokkauslinkin lähettäminen uudelleen hakijalle
 * Hakemuslistaukselle uusittu layout ja valinnan tila
+* Lomakeosioiden kutistaminen editorinäkymässä
 
 # 1.11.2017
 
