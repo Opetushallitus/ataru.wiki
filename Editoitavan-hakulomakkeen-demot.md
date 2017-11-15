@@ -1,7 +1,7 @@
 # 15.11.2017
 
 * Muokkauslinkin lähettäminen uudelleen hakijalle
-* Hakemuslistaukselle uusittu layout ja valinnan tila
+* Hakemuslistaukselle uusittu layout ja valinnan tila ([hakemukset](https://testi.virkailija.opintopolku.fi/lomake-editori/applications/haku/1.2.246.562.29.64944541586))
 * Lomakeosioiden kutistaminen editorinäkymässä ([lomake](https://testi.virkailija.opintopolku.fi/lomake-editori/editor/03e6e643-9ba4-45a0-a463-e41a4a967f7d))
 * Tekstialueen vastauksen kappalejaot ([hakemus](https://testi.virkailija.opintopolku.fi/lomake-editori/applications/search?application-key=1.2.246.562.11.00000000000000005341&term=240989-065T))
 
