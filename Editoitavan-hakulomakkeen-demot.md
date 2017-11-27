@@ -1,6 +1,7 @@
 # 29.11.2017
 
 * Parannuksia hakemuslistauksen navigaatioon
+* Virkailijan asetukset
 
 # 15.11.2017
 
