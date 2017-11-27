@@ -1,6 +1,6 @@
-# 28.11.2017
+# 29.11.2017
 
-
+* Parannuksia hakemuslistauksen navigaatioon
 
 # 15.11.2017
 
