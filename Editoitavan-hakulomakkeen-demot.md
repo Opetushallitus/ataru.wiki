@@ -1,6 +1,7 @@
 # 29.11.2017
 
 * Parannuksia hakemuslistauksen navigaatioon
+* Excel-vientiin hakukohdekohtaiset tilat
 * Virkailijan asetukset
 
 # 15.11.2017
