@@ -1,7 +1,7 @@
 # 29.11.2017
 
 * Parannuksia hakemuslistauksen navigaatioon 
-* Excel-vientiin hakukohdekohtaiset tilat ([haku](https://testi.virkailija.opintopolku.fi/lomake-editori/applications/haku/1.2.246.562.29.46696136335)) ([monta hakukohdetta hakemuksella](https://testi.virkailija.opintopolku.fi/lomake-editori/applications/hakukohde/1.2.246.562.20.863589683110))
+* Excel-vientiin hakukohdekohtaiset tilat ([haku](https://testi.virkailija.opintopolku.fi/lomake-editori/applications/haku/1.2.246.562.29.46696136335)) ([monta hakukohdetta hakemuksella](https://testi.virkailija.opintopolku.fi/lomake-editori/applications/haku/1.2.246.562.29.714277015210))
 * Virkailijan asetukset
 
 # 15.11.2017
