@@ -1,7 +1,7 @@
 # 13.12.2017
 
 * Virkailijan muistiinpanot tallennuskohtaisiksi
-* Jatkuva haku / ei hakuaikaa: hakija voi muokata tietojaan, kun hakemus tilassa täydennyspyyntö
+* Jatkuva haku / ei hakuaikaa: hakija voi muokata tietojaan, kun hakemus tilassa täydennyspyyntö ([hakemusten käsittely](https://testi.virkailija.opintopolku.fi/lomake-editori/applications/haku/1.2.246.562.29.64944541586?application-key=1.2.246.562.11.00000000000000005379)) ([hakemuksen muokkaus](https://testi.opintopolku.fi/hakemus?modify=zfjSGxUBTTLwsUMOCrChVtbz7z6evAET91o6ZWg8REpcQQ))
 
 # 29.11.2017
 
