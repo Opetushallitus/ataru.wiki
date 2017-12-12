@@ -1,3 +1,8 @@
+# 13.12.2017
+
+* Virkailijan muistiinpanot tallennuskohtaisiksi
+* Jatkuva haku / ei hakuaikaa: hakija voi muokata tietojaan, kun hakemus tilassa täydennyspyyntö
+
 # 29.11.2017
 
 * Parannuksia hakemuslistauksen navigaatioon 
