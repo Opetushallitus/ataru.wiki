@@ -1,5 +1,5 @@
 Käännöksien ylläpito on nyt mahdollista muokkaamalla [tätä](https://github.com/Opetushallitus/ataru/blob/master/src/cljc/ataru/translations/texts.cljc) sivua GitHubissa. Toteutus mahdollistaa nykyisten käännösten tekstien muokkaamisen suoraan projektin versionhallintaan ilman erillisiä työkaluja. Alla tarkemat ohjeet:
 
 * Etsi käyttöliittymästä (hakijan puolelta) teksti jonka käännös on mielestäsi väärä.
-* Avaa [tämä](https://github.com/Opetushallitus/ataru/blob/master/src/cljc/ataru/translations/texts.cljc) sivu, ja etsi vastaava teksti sivulta (mm. selaimen hakutoimintoa käyttäen)
+* Avaa [tämä](https://github.com/Opetushallitus/ataru/blob/master/src/cljc/ataru/translations/texts.cljc) sivu, ja etsi vastaava teksti sivulta (esim. selaimen hakutoimintoa käyttäen)
 * Kun oikea kohta on löytynyt, voit muokata lainausmerkkien _"välissä"_ olevaa tekstiä. Kun muokkaat, **ole tarkka ettet riko lainausmerkkien _eheyttä_**, eli ettet poista tai lisää lainausmerkkejä sivulle. Jos käännöksesi tarvitsee lainausmerkkejä, käytä yksinekertaisia ' lainauksia, tai lisää merkki \ lainausmerkin eteen. Esim: "tekstiä **'jossa'** on lainauksia" tai "tekstiä **\\"jossa\\"** on lainauksia"
