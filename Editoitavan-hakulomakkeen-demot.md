@@ -1,3 +1,7 @@
+# 10.1.2018
+
+* Valintakäyttöliittymä ([hakeneet-välilehti](https://testi.virkailija.opintopolku.fi/valintalaskenta-ui/app/index.html#/haku/1.2.246.562.29.44593583527/hakukohde/1.2.246.562.20.45312310829/perustiedot))
+
 # 13.12.2017
 
 * Virkailijan muistiinpanot tallennuskohtaisiksi ([hakemusten käsittely](https://testi.virkailija.opintopolku.fi/lomake-editori/applications/242fb426-d2db-4488-affb-0d25178b5efe))
