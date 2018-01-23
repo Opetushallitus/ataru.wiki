@@ -1,6 +1,7 @@
 # 24.1.2018
 
 * Uusittu design haku- ja hakemuslistasivuille ([haut](https://testi.virkailija.opintopolku.fi/lomake-editori/applications))
+* Kysymysten poiston vahvistus
 
 # 10.1.2018
 
