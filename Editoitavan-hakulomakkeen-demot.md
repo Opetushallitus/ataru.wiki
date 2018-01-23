@@ -1,3 +1,7 @@
+# 24.1.2018
+
+* Uusittu design haku- ja hakemuslistasivuille ([haut](https://testi.virkailija.opintopolku.fi/lomake-editori/applications))
+
 # 10.1.2018
 
 * Valintakäyttöliittymä ([hakeneet-välilehti](https://testi.virkailija.opintopolku.fi/valintalaskenta-ui/app/index.html#/haku/1.2.246.562.29.44593583527/hakukohde/1.2.246.562.20.45312310829/perustiedot))
