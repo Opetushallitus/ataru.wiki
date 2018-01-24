@@ -2,6 +2,7 @@
 
 * Uusittu design haku- ja hakemuslistasivuille ([haut](https://testi.virkailija.opintopolku.fi/lomake-editori/applications))
 * Kysymysten poiston vahvistus
+* Hakukohteiden priorisointi [hakemus](https://oppija.untuva.aws.opintopolku.fi/hakemus/haku/1.2.246.562.29.44593583527), [käsittely] (https://virkailija.untuva.aws.opintopolku.fi/lomake-editori/applications/haku/1.2.246.562.29.44593583527)
 
 # 10.1.2018
 
