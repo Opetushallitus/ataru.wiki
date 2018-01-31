@@ -1,8 +1,8 @@
 # 31.1.2018
-* Hakukohdekohtaisiin kysymyksiin hakukohteiden nimet näkyville [lomake](https://oppija.untuva.aws.opintopolku.fi/hakemus/haku/1.2.246.562.29.44593583527)
 * Uusittu design haku- ja hakemuslistasivuille ([haut](https://testi.virkailija.opintopolku.fi/lomake-editori/applications))
-* Kysymysten poiston vahvistus
+* Hakukohdekohtaisiin kysymyksiin hakukohteiden nimet näkyville [lomake](https://oppija.untuva.aws.opintopolku.fi/hakemus/haku/1.2.246.562.29.44593583527)
 * Hakukohteiden priorisointi [hakemus](https://oppija.untuva.aws.opintopolku.fi/hakemus/haku/1.2.246.562.29.44593583527), [käsittely](https://virkailija.untuva.aws.opintopolku.fi/lomake-editori/applications/haku/1.2.246.562.29.44593583527)
+* Kysymysten poiston vahvistus
 
 # 24.1.2018
 Peruutettiin koska ei saatu videojakoa toimimaan.
