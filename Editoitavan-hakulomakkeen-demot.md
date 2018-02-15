@@ -1,4 +1,5 @@
 # 16.2.2018
+* Hakemuksen muokkauslinkki kertakäyttöiseksi + uuden linkin tilaaminen
 
 # 31.1.2018
 * Uusittu design haku- ja hakemuslistasivuille ([haut](https://testi.virkailija.opintopolku.fi/lomake-editori/applications))
