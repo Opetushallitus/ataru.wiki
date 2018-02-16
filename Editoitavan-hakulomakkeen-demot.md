@@ -2,7 +2,7 @@
 * Hakemuksen muokkauslinkki kertakäyttöiseksi + uuden linkin tilaaminen
 * Excel-taulukkoon henkilötiedot ONR:stä
 * Hakukohdekohtaisten hakuaikojen huomioitin lomakkeen luonnissa ja muokkauksessa
-* Kotikunta koodistoarvoksi uusiin lomakkeisiin
+* Kotikunta koodistoarvoksi uusiin lomakkeisiin ([lomake](https://virkailija.testiopintopolku.fi/lomake-editori/editor/d3e52f73-ccee-4427-815e-fe46aa1fc2c1))
 
 # 31.1.2018
 * Uusittu design haku- ja hakemuslistasivuille ([haut](https://testi.virkailija.opintopolku.fi/lomake-editori/applications))
