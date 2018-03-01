@@ -1,3 +1,11 @@
+# 2.3.2018
+* ? Hakutoivehaun toiminta ?
+* Hakukohderyhmäkohtaiset kysymykset
+* Lukuarvovastaus tekstikenttään
+* Yksilöimättömät hakijat listaus
+* Hakemusnumerolla hakeminen
+* Muutoslogin ja muistiinpanojen järjestys käännetty
+
 # 16.2.2018
 * Hakemuksen muokkauslinkki kertakäyttöiseksi + uuden linkin tilaaminen
 * Excel-taulukkoon henkilötiedot ONR:stä
