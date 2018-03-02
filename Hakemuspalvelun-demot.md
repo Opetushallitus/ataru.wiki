@@ -1,7 +1,7 @@
 # 2.3.2018
 * ? Hakutoivehaun toiminta ?
 * Hakukohderyhmäkohtaiset kysymykset
-* Lukuarvovastaus tekstikenttään
+* Lukuarvovastaus tekstikenttään ([lomake](https://virkailija.testiopintopolku.fi/lomake-editori/editor/81e35b13-8bef-4218-83bb-ee85e6646ab2)
 * Yksilöimättömät hakijat listaus
 * Hakemusnumerolla hakeminen
 * Muutoslogin ja muistiinpanojen järjestys käännetty
