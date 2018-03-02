@@ -4,7 +4,7 @@
 * Lukuarvovastaus tekstikenttään ([lomake](https://virkailija.testiopintopolku.fi/lomake-editori/editor/81e35b13-8bef-4218-83bb-ee85e6646ab2))
 * Yksilöimättömät hakijat listaus
 * Hakemusnumerolla hakeminen ([suora linkki](https://virkailija.testiopintopolku.fi/lomake-editori/applications/search?term=1.2.246.562.11.00000000000000005477))
-* Muutoslogin ja muistiinpanojen järjestys käännetty
+* Muutoslogin ja muistiinpanojen järjestys käännetty ([esimerkki](https://virkailija.testiopintopolku.fi/lomake-editori/applications/search?term=1.2.246.562.11.00000000000000005477))
 
 # 16.2.2018
 * Hakemuksen muokkauslinkki kertakäyttöiseksi + uuden linkin tilaaminen
