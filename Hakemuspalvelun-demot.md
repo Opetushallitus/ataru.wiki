@@ -1,9 +1,9 @@
 # 2.3.2018
-* ? Hakutoivehaun toiminta ?
+* Hakutoivehaun toiminta: usea hakuehto ja aakkosjärjestys ([lomake](https://untuvaopintopolku.fi/hakemus/haku/1.2.246.562.29.75203638285))
+* Hakemuksen etsiminen hakemus- ja oppijanumerolla ([suora linkki](https://virkailija.testiopintopolku.fi/lomake-editori/applications/search?term=1.2.246.562.11.00000000000000005477))
 * Hakukohderyhmäkohtaiset kysymykset ([lomake](https://virkailija.testiopintopolku.fi/lomake-editori/editor/81e35b13-8bef-4218-83bb-ee85e6646ab2)) ([hakemuksen täyttö](https://testiopintopolku.fi/hakemus/haku/1.2.246.562.29.94968429889))
 * Lukuarvovastaus tekstikenttään ([lomake](https://virkailija.testiopintopolku.fi/lomake-editori/editor/81e35b13-8bef-4218-83bb-ee85e6646ab2))
 * Yksilöimättömät hakijat listaus ([hakemuslistaus](https://virkailija.testiopintopolku.fi/lomake-editori/applications/81e35b13-8bef-4218-83bb-ee85e6646ab2))
-* Hakemusnumerolla hakeminen ([suora linkki](https://virkailija.testiopintopolku.fi/lomake-editori/applications/search?term=1.2.246.562.11.00000000000000005477))
 * Muutoslogin ja muistiinpanojen järjestys käännetty ([esimerkki](https://virkailija.testiopintopolku.fi/lomake-editori/applications/search?term=1.2.246.562.11.00000000000000005477))
 
 # 16.2.2018
