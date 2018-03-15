@@ -1,3 +1,7 @@
+# 15.3.2018
+* Muokattava vahvistussähköposti
+* Lisäkysymyksen lisäkysymys
+
 # 2.3.2018
 * Hakutoivehaun toiminta: usea hakuehto ja aakkosjärjestys ([lomake](https://untuvaopintopolku.fi/hakemus/haku/1.2.246.562.29.75203638285))
 * Hakemuksen etsiminen hakemus- ja oppijanumerolla ([oppija-oid](https://virkailija.testiopintopolku.fi/lomake-editori/applications/search?term=1.2.246.562.11.00000000000000005477)) ([hakemus-oid](https://virkailija.testiopintopolku.fi/lomake-editori/applications/search?term=1.2.246.562.11.00000000000000005477))
