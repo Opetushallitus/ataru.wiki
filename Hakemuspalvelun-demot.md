@@ -1,6 +1,7 @@
 # 6.4.2018
 * Yhtäaikaisen muokkauksen tuki
 * Hakemuksen esikatselu
+* Haun nimi näkyviin hakemusten käsittelyssä
 
 # 16.3.2018
 * Muokattava vahvistussähköposti
