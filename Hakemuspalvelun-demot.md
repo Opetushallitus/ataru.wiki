@@ -1,3 +1,7 @@
+# 6.4.2018
+* Yhtäaikaisen muokkauksen tuki
+* Hakemuksen esikatselu
+
 # 16.3.2018
 * Muokattava vahvistussähköposti
 * Lisäkysymyksen lisäkysymys
