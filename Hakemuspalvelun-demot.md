@@ -2,6 +2,7 @@
 * Yhtäaikaisen muokkauksen tuki
 * Hakemuksen esikatselu
 * Haun nimi näkyviin hakemusten käsittelyssä
+* Yksittäisten osioiden avaaminen ja sulkeminen
 
 # 16.3.2018
 * Muokattava vahvistussähköposti
