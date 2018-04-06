@@ -3,6 +3,7 @@
 * Hakemuksen esikatselu
 * Haun nimi näkyviin hakemusten käsittelyssä
 * Yksittäisten osioiden avaaminen ja sulkeminen
+* Kysymyksen tekijän ja muokkaajan nimi näkyviin ([lomake](https://virkailija.untuvaopintopolku.fi/lomake-editori/editor/ce640691-8e9c-4d6d-b17e-b639520a95d9))
 
 # 16.3.2018
 * Muokattava vahvistussähköposti
