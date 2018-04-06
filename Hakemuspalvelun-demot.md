@@ -1,7 +1,7 @@
 # 6.4.2018
 * Yhtäaikaisen muokkauksen tuki
-* Hakemuksen esikatselu
-* Haun nimi näkyviin hakemusten käsittelyssä
+* Hakemuksen esikatselu ([haku](https://testiopintopolku.fi/hakemus/haku/1.2.246.562.29.25191045126))
+* Haun nimi näkyviin hakemusten käsittelyssä ([hakemukset](https://virkailija.testiopintopolku.fi/lomake-editori/applications/search?application-key=1.2.246.562.11.00000000000000005433&term=1.2.246.562.24.50824244678))
 * Yksittäisten osioiden avaaminen ja sulkeminen ([lomake](https://virkailija.testiopintopolku.fi/lomake-editori/editor/6c14cdf1-6b8b-42bb-b9b8-684d27ccf302))
 * Kysymyksen tekijän ja muokkaajan nimi näkyviin ([lomake](https://virkailija.untuvaopintopolku.fi/lomake-editori/editor/ce640691-8e9c-4d6d-b17e-b639520a95d9))
 
