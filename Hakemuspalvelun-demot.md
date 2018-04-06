@@ -2,7 +2,7 @@
 * Yhtäaikaisen muokkauksen tuki
 * Hakemuksen esikatselu
 * Haun nimi näkyviin hakemusten käsittelyssä
-* Yksittäisten osioiden avaaminen ja sulkeminen
+* Yksittäisten osioiden avaaminen ja sulkeminen ([lomake](https://virkailija.testiopintopolku.fi/lomake-editori/editor/6c14cdf1-6b8b-42bb-b9b8-684d27ccf302))
 * Kysymyksen tekijän ja muokkaajan nimi näkyviin ([lomake](https://virkailija.untuvaopintopolku.fi/lomake-editori/editor/ce640691-8e9c-4d6d-b17e-b639520a95d9))
 
 # 16.3.2018
