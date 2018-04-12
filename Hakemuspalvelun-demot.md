@@ -1,3 +1,6 @@
+# 13.4.2018
+* Varoitus sulkiessa selaimessa tallentamatonta hakemussivua 
+
 # 6.4.2018
 * Yhtäaikaisen muokkauksen tuki
 * Hakemuksen esikatselu ([hakulomake](https://testiopintopolku.fi/hakemus/haku/1.2.246.562.29.25191045126))
