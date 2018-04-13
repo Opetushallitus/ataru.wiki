@@ -1,5 +1,6 @@
 # 13.4.2018
 * Varoitus sulkiessa selaimessa tallentamatonta hakemussivua 
+* Lomakkeen kysymyksiä voi asettaa hakutoiveiden valinnan yläpuolelle
 
 # 6.4.2018
 * Yhtäaikaisen muokkauksen tuki
