@@ -1,5 +1,5 @@
 # 13.4.2018
-* Varoitus sulkiessa selaimessa tallentamatonta hakemussivua 
+* Varoitus sulkiessa selaimessa tallentamatonta hakemussivua ([lomake](https://virkailija.testiopintopolku.fi/lomake-editori/editor/37e9cadb-da24-42f6-86df-807f0f8ab946))
 * Lomakkeen kysymyksiä voi asettaa hakutoiveiden valinnan yläpuolelle
 
 # 6.4.2018
