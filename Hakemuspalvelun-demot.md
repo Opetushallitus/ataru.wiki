@@ -1,3 +1,7 @@
+# 27.4.2018
+* Koodiston lisäkysymykset
+* Kysymysten siirtäminen ja lisäkysymysten piilottaminen
+
 # 13.4.2018
 * Lomakkeen kysymyksiä voi asettaa hakutoiveiden valinnan yläpuolelle
 * Varoitus sulkiessa selaimessa tallentamatonta hakemussivua ([lomake](https://virkailija.testiopintopolku.fi/lomake-editori/editor/37e9cadb-da24-42f6-86df-807f0f8ab946))
