@@ -2,7 +2,7 @@
 * Koodiston lisäkysymykset
 * Kysymysten siirtäminen ja lisäkysymysten piilottaminen
 * Liitemerkinnät
-* Ensisijaisesti hakeneet
+* Ensisijaisesti hakeneet ([hakemustenkäsittely](https://virkailija.testiopintopolku.fi/lomake-editori/applications/hakukohde/1.2.246.562.20.91276104279))
 
 # 13.4.2018
 * Lomakkeen kysymyksiä voi asettaa hakutoiveiden valinnan yläpuolelle
