@@ -1,6 +1,8 @@
 # 27.4.2018
 * Koodiston lisäkysymykset
 * Kysymysten siirtäminen ja lisäkysymysten piilottaminen
+* Liitemerkinnät
+* Ensisijaisesti hakeneet
 
 # 13.4.2018
 * Lomakkeen kysymyksiä voi asettaa hakutoiveiden valinnan yläpuolelle
