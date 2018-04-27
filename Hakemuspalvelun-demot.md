@@ -3,6 +3,7 @@
 * Kysymysten siirtäminen ja lisäkysymysten piilottaminen
 * Liitemerkinnät ([hakemus](https://virkailija.testiopintopolku.fi/lomake-editori/applications/hakukohde/1.2.246.562.20.91276104279?application-key=1.2.246.562.11.00000000000000005582))
 * Ensisijaisesti hakeneet ([hakemustenkäsittely](https://virkailija.testiopintopolku.fi/lomake-editori/applications/hakukohde/1.2.246.562.20.91276104279))
+* Hakemustenkäsittely usean oppilaitoksen haussa
 
 # 13.4.2018
 * Lomakkeen kysymyksiä voi asettaa hakutoiveiden valinnan yläpuolelle
