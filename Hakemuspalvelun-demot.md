@@ -1,3 +1,7 @@
+# 11.5.2018
+* Sähköpostit kokonaan muokattaviksi
+* Hakukohteet valintaan hakemusten käsittelyssä tarjoajanimet
+
 # 27.4.2018
 * Koodiston lisäkysymykset
 * Kysymysten siirtäminen ja lisäkysymysten piilottaminen
