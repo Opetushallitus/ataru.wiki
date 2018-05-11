@@ -2,6 +2,7 @@
 * Organisaatiovalinta
 * Sähköpostit kokonaan muokattaviksi
 * Hakukohteet valintaan hakemusten käsittelyssä tarjoajanimet
+* Hakemuksen jättöpäivä ([lomake](https://virkailija.testiopintopolku.fi/lomake-editori/applications/haku/1.2.246.562.29.67341206166))
 
 # 27.4.2018
 * Koodiston lisäkysymykset
