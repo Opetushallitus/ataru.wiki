@@ -1,4 +1,5 @@
 # 11.5.2018
+* Organisaatiovalinta
 * Sähköpostit kokonaan muokattaviksi
 * Hakukohteet valintaan hakemusten käsittelyssä tarjoajanimet
 
