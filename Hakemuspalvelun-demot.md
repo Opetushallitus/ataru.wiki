@@ -1,3 +1,9 @@
+# 25.5.2018
+* Lomakkeen lukitseminen
+* Hakemuksen virkailijatäyttö ja -testaus
+* Hakuaika päättymässä -ilmoitus
+* Ylioppilastutkinto antaa hakukelpoisuuden
+
 # 11.5.2018
 * Organisaatiovalinta
 * Sähköpostit kokonaan muokattaviksi
