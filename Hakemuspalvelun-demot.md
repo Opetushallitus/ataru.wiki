@@ -3,6 +3,7 @@
 * Hakemuksen virkailijatäyttö ja -testaus
 * Hakuaika päättymässä -ilmoitus
 * Ylioppilastutkinto antaa hakukelpoisuuden
+* Hakemuslistauksen lisärajaimet
 
 # 11.5.2018
 * Organisaatiovalinta
