@@ -1,3 +1,7 @@
+# 8.6.2018
+* Monikansallisuustuki
+* Pohjakoulutus-suodatus hakemuslistaan
+
 # 25.5.2018
 * Lomakkeen lukitseminen
 * Hakemuksen virkailijatäyttö ja -testaus
