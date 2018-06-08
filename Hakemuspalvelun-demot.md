@@ -1,6 +1,7 @@
 # 8.6.2018
 * Monikansallisuustuki
 * Pohjakoulutus-suodatus hakemuslistaan
+* Ilmoitus riittämättömästä pohjakoulutuksesta ([lomake](https://virkailija.testiopintopolku.fi/lomake-editori/api/preview/haku/1.2.246.562.29.67341206166?lang=fi))
 
 # 25.5.2018
 * Lomakkeen lukitseminen
