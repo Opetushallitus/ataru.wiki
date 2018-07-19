@@ -1,3 +1,7 @@
+# 20.7.2018
+* Pohjakoulutus hakukriteeriksi hakemuslistauksessa
+* Henkilötiedot näkyviin ja muokattavaksi virkailijan hakemusmuokkauksessa
+
 # 8.6.2018
 * Monikansallisuustuki
 * Ilmoitus riittämättömästä pohjakoulutuksesta ([lomake](https://virkailija.testiopintopolku.fi/lomake-editori/api/preview/haku/1.2.246.562.29.67341206166?lang=fi))
