@@ -1,3 +1,12 @@
+# 17.8.2018
+* Massasähköpostiviestin lähetys hakijoille
+* Muistiinpanot Excel-tiedostoihin
+* Käyttöliittymäparannuksia hakijalle:
+  * Dialogi sähköpostin varmistukseen
+  * Korostevärejä monivalintojen vaihtoehtoihin ja nappeihin
+* Käyttöliittymäparannuksia virkailijalle:
+  * Selkeämmät sulkuraksit popup-ikkunoihin
+
 # 20.7.2018
 * Pohjakoulutus hakukriteeriksi hakemuslistauksessa ([haku](https://virkailija.testiopintopolku.fi/lomake-editori/applications/haku/1.2.246.562.29.25191045126))
 * Henkilötiedot näkyviin ja muokattavaksi virkailijan hakemusmuokkauksessa ([hakemus](https://virkailija.testiopintopolku.fi/lomake-editori/applications/haku/1.2.246.562.29.52922621538?application-key=1.2.246.562.8.00000000000000000953))
