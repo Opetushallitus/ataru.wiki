@@ -1,6 +1,7 @@
 # 17.8.2018
 * Massasähköpostiviestin lähetys hakijoille
 * Muistiinpanot Excel-tiedostoihin
+* Liitteen poisto
 * Käyttöliittymäparannuksia hakijalle:
   * Dialogi sähköpostin varmistukseen
   * Korostevärejä monivalintojen vaihtoehtoihin ja nappeihin
