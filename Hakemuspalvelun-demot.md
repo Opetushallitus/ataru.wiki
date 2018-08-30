@@ -1,6 +1,7 @@
 # 31.8.2018
 * Uusi esikatselunappi
 * Selkeämpi ilmoitus vastaanotetusta hakemuksesta
+* Sähköpostille varmistuskenttä (yhteishakuun)
 
 # 17.8.2018
 * Massasähköpostiviestin lähetys hakijoille
