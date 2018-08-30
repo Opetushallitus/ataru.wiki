@@ -1,3 +1,7 @@
+# 31.8.2018
+* Uusi esikatselunappi
+* Selkeämpi ilmoitus vastaanotetusta hakemuksesta
+
 # 17.8.2018
 * Massasähköpostiviestin lähetys hakijoille
 * Muistiinpanot Excel-tiedostoihin
