@@ -2,6 +2,7 @@
 * Uusi esikatselunappi
 * Selkeämpi ilmoitus vastaanotetusta hakemuksesta
 * Sähköpostille varmistuskenttä (yhteishakuun)
+* Hakukohteella rajaus, kun hakukohderyhmä on valittuna (hakemukset näkymässä)
 
 # 17.8.2018
 * Massasähköpostiviestin lähetys hakijoille
