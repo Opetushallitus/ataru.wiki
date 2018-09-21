@@ -1,3 +1,9 @@
+# 21.9.2018
+* Uusia hakukriteereitä/suodattimia hakemuslistaukseen
+  * Aktiivinen/passiivinen
+  * Hetu/ei hetua
+* Hakukohderyhmä-Excel
+
 # 31.8.2018
 * Uusi esikatselunappi
 * Selkeämpi ilmoitus vastaanotetusta hakemuksesta
