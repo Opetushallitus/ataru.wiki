@@ -3,6 +3,7 @@
   * Aktiivinen/passiivinen
   * Hetu/ei hetua
 * Hakukohderyhmä-Excel
+* Suorituskykyparannuksia hakijan ja virkailijan käyttöliittymiin
 
 # 31.8.2018
 * Uusi esikatselunappi
