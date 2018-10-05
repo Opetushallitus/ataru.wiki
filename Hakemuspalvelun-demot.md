@@ -1,7 +1,6 @@
 # 5.10.2018
 * Hakemuslistauksen käyttöliittymämuutokset
   * Käsittelyvaiherajaimen hakemusmäärät
-  * "Ensisijaisesti hakukohteeseen hakukohderyhmässä hakeneet" toimii kuten "hakukohteeseen hakeneet"
   * Hakemuksen avaaminen "hakukohteeseen hakeneet" listauksesta valitsee ko. hakukohteen
   * Valittu hakukohde korostettuna "hakukohteeseen hakeneet" listauksessa
   * Edellinen ja seuraava hakemus painikkeet
