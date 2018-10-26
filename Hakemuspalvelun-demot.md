@@ -1,3 +1,9 @@
+# 26.10.2018
+* Vastausmuutosnäkymän käyttöliittymämuutokset
+* Liitepyynnön hakijalle näkyvät käyttöliittymämuutokset
+  * Liitekohtainen palautuksen takaraja
+  * Liitteen latauksen edistyminen
+
 # 5.10.2018
 * Hakemuslistauksen käyttöliittymämuutokset
   * Käsittelyvaiherajaimen hakemusmäärät
