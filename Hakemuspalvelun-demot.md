@@ -3,6 +3,7 @@
 * Liitepyynnön hakijalle näkyvät käyttöliittymämuutokset
   * Liitekohtainen palautuksen takaraja
   * Liitteen latauksen edistyminen
+* Vahvistussähköpostissa näkyvät liitepyynnöt
 
 # 5.10.2018
 * Hakemuslistauksen käyttöliittymämuutokset
