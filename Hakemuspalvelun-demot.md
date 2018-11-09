@@ -3,6 +3,7 @@
   * Tuki suurille tiedostoille (1 GB)
   * Tuki audio- ja videotiedostoille
   * Katkenneen tiedonsiirron jatkaminen
+* Kuuluu hakukohteisiin tieto infoelementeissä
 * Osion sisällä voi sulkea kysymyselementtejä
 * Osiot suljettu oletusarvoisesti
 * Postitettava liitepyyntö
