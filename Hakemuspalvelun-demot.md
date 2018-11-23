@@ -1,3 +1,7 @@
+# 23.11.2018
+* Lomakkeen automaattisen tallennuksen kytkeminen pois päältä [lomake](https://virkailija.testiopintopolku.fi/lomake-editori/editor/fc47234d-a2c6-4d1e-99f3-4c25f033b370)
+* Rajaavat ja priorisoivat hakukohderyhmät [hakulomakkeen hallinta](https://virkailija.testiopintopolku.fi/hakulomakkeenhallinta-ui/app/index.html#/applicationSystemForm)
+
 # 9.11.2018
 * Liitetiedostotoiminnallisuuksia ([lomake](http://localhost:8351/hakemus/c0994b4c-934a-4c36-ad83-95fe3b564af1?lang=fi)):
   * Tuki suurille tiedostoille (1 GB)
