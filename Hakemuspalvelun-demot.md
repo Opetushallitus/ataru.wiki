@@ -1,3 +1,6 @@
+# 11.1.2019
+* Sivutettu hakemuslistaus
+
 # 23.11.2018
 * Lomakkeen automaattisen tallennuksen kytkeminen pois päältä [lomake](https://virkailija.testiopintopolku.fi/lomake-editori/editor/fc47234d-a2c6-4d1e-99f3-4c25f033b370)
 * Rajaavat ja priorisoivat hakukohderyhmät [hakulomakkeen hallinta](https://virkailija.testiopintopolku.fi/hakulomakkeenhallinta-ui/app/index.html#/applicationSystemForm), [lomake](https://virkailija.testiopintopolku.fi/lomake-editori/api/preview/haku/1.2.246.562.29.70000333388?lang=fi)
