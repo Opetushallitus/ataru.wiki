@@ -1,5 +1,6 @@
 # 11.1.2019
 * Sivutettu hakemuslistaus
+* Usean hakukohteen käsittely kerralla
 
 # 23.11.2018
 * Lomakkeen automaattisen tallennuksen kytkeminen pois päältä [lomake](https://virkailija.testiopintopolku.fi/lomake-editori/editor/fc47234d-a2c6-4d1e-99f3-4c25f033b370)
