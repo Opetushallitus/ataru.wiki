@@ -1,7 +1,7 @@
 # 11.1.2019
+* Hakukohteen tekstihaku
 * Sivutettu hakemuslistaus
 * Usean hakukohteen käsittely kerralla [hakemus](https://virkailija.testiopintopolku.fi/lomake-editori/applications/hakukohde/1.2.246.562.20.744691051710?application-key=1.2.246.562.11.00000000000000081058)
-* Hakukohteen tekstihaku
 * Piste-kenttään mahdollisuus suurempiin lukuihin ja desimaaleihin
 
 # 23.11.2018
