@@ -9,4 +9,6 @@ Rajapinnan kutsuminen vaatii session muodostamista seuraavalla protokollalla:
 3. Muodosta sessio tekemällä GET pyyntö `https://virkailija.testiopintopolku.fi/lomake-editori/auth/cas?ticket=<ST>`. Ota talteen keksi `ring-session`
 4. Välitä `ring-session` keksi API kutsuissa
 
+[https://confluence.csc.fi/display/oppija/Rajapintojen+autentikaatio](https://confluence.csc.fi/display/oppija/Rajapintojen+autentikaatio)
+
 Suppea CAS REST API ohje [https://apereo.github.io/cas/4.2.x/protocol/REST-Protocol.html](https://apereo.github.io/cas/4.2.x/protocol/REST-Protocol.html)
