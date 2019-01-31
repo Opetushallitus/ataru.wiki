@@ -1,3 +1,6 @@
+# 1.2.2019
+* Organisaatiovalintaan lisätty hakukohderyhmät ja parannettu hakua
+
 # 11.1.2019
 * Hakukohteen tekstihaku
 * Sivutettu hakemuslistaus
