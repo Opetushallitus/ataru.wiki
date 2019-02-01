@@ -1,5 +1,10 @@
 # 1.2.2019
 * Organisaatiovalintaan lisätty hakukohderyhmät ja parannettu hakua
+* Ota käyttöön rajaimet -painike
+* Ehdollisesti hakukelpoinen ja automaattinen hakukelpoisuus
+* Kysymysten kopio, leikkaa ja liimaa
+* Hakemusnumeron loppuosalla hakeminen
+* Tarkkeiden poisto nimihaussa
 
 # 11.1.2019
 * Hakukohteen tekstihaku
