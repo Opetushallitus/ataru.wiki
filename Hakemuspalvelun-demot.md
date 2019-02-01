@@ -2,7 +2,7 @@
 * Organisaatiovalintaan lisätty hakukohderyhmät ja parannettu hakua
 * Ota käyttöön rajaimet -painike
 * Kysymysten kopio, leikkaa ja liimaa
-* Ehdollisesti hakukelpoinen ja automaattinen hakukelpoisuus
+* Ehdollisesti hakukelpoinen ja automaattinen hakukelpoisuus [hakukohde](https://virkailija.hahtuvaopintopolku.fi/lomake-editori/applications/hakukohde/1.2.246.562.20.87229071573)
 * Hakemusnumeron loppuosalla hakeminen [haku](https://virkailija.testiopintopolku.fi/lomake-editori/applications/search?term=79619)
 * Tarkkeiden poisto nimihaussa [haku](https://virkailija.testiopintopolku.fi/lomake-editori/applications/search?term=Penttila)
 
