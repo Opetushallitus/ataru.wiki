@@ -3,7 +3,7 @@
 * Ota käyttöön rajaimet -painike
 * Ehdollisesti hakukelpoinen ja automaattinen hakukelpoisuus
 * Kysymysten kopio, leikkaa ja liimaa
-* Hakemusnumeron loppuosalla hakeminen
+* Hakemusnumeron loppuosalla hakeminen [haku](https://virkailija.testiopintopolku.fi/lomake-editori/applications/search?term=79619)
 * Tarkkeiden poisto nimihaussa
 
 # 11.1.2019
