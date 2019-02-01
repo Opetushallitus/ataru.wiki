@@ -4,7 +4,7 @@
 * Ehdollisesti hakukelpoinen ja automaattinen hakukelpoisuus
 * Kysymysten kopio, leikkaa ja liimaa
 * Hakemusnumeron loppuosalla hakeminen [haku](https://virkailija.testiopintopolku.fi/lomake-editori/applications/search?term=79619)
-* Tarkkeiden poisto nimihaussa
+* Tarkkeiden poisto nimihaussa [haku](https://virkailija.testiopintopolku.fi/lomake-editori/applications/search?term=Penttila)
 
 # 11.1.2019
 * Hakukohteen tekstihaku
