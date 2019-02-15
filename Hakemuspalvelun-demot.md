@@ -1,7 +1,7 @@
 # 15.2.2019
 * Excelin luonti valituista kysymyksistä
 * Hakukohteen nimi käsittelymerkinnän muutoksesta kertovassa tapahtumamerkinnässä [hakemus](https://virkailija.testiopintopolku.fi/lomake-editori/applications/search?term=1.2.246.562.11.00000000000000103613)
-* Hakukohteen tarjoajan nimi hakijalle lähtevässä sähköpostissa
+* Hakukohteen tarjoajan nimi hakijalle lähtevässä sähköpostissa [sähköposti](https://fakemailer.testiopintopolku.fi/1550217010.32-0.589103391864.eml)
 
 # 1.2.2019
 * Organisaatiovalintaan lisätty hakukohderyhmät ja parannettu hakua
