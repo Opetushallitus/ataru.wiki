@@ -1,3 +1,9 @@
+# 15.2.2019
+* Excelin luonti valituista kysymyksistä
+* Ilmoitus jos useampi käyttäjä tarkastelee hakemusta
+* Hakukohteen nimi käsittelymerkinnän muutoksesta kertovassa tapahtumamerkinnässä
+* Hakukohteen tarjoajan nimi hakijalle lähtevässä sähköpostissa
+
 # 1.2.2019
 * Organisaatiovalintaan lisätty hakukohderyhmät ja parannettu hakua
 * Ota käyttöön rajaimet -painike
