@@ -1,3 +1,6 @@
+# 1.3.2019
+* Rajoitettu valinta lomakkeella.
+
 # 15.2.2019
 * Excelin luonti valituista kysymyksistä (8fd1b473-fd03-4ae5-8da4-0bc4cfd53d24)
 * Hakukohteen nimi käsittelymerkinnän muutoksesta kertovassa tapahtumamerkinnässä [hakemus](https://virkailija.testiopintopolku.fi/lomake-editori/applications/search?term=1.2.246.562.11.00000000000000103613)
