@@ -1,6 +1,6 @@
 # 15.3.2019
 * Rajoitettu valinta lomakkeella.
-* Uusittu ilmoitus päättyvästä hakuajasta
+* Uusittu ilmoitus päättyvästä hakuajasta [lomake](https://hahtuvaopintopolku.fi/hakemus/haku/1.2.246.562.29.70000333388?lang=fi)
 * Listattuna vain haut joissa hakukierros käynnissä
 * Hakemuslistauksen sivutus
 
