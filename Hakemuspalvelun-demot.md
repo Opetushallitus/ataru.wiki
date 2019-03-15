@@ -1,8 +1,8 @@
 # 15.3.2019
 * Rajoitettu valinta lomakkeella.
 * Uusittu ilmoitus päättyvästä hakuajasta [lomake](https://hahtuvaopintopolku.fi/hakemus/haku/1.2.246.562.29.70000333388?lang=fi)
-* Listattuna vain haut joissa hakukierros käynnissä [Hakemuspalvelu](https://virkailija.hahtuvaopintopolku.fi/lomake-editori/)
-* Hakemuslistauksen sivutus
+* Listattuna vain haut joissa hakukierros käynnissä [Lomakkeet](https://virkailija.hahtuvaopintopolku.fi/lomake-editori/)
+* Hakemuslistauksen sivutus [Hakemukset](https://virkailija.hahtuvaopintopolku.fi/lomake-editori/applications/)
 
 # 15.2.2019
 * Excelin luonti valituista kysymyksistä (8fd1b473-fd03-4ae5-8da4-0bc4cfd53d24)
