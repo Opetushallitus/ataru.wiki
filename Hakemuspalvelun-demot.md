@@ -1,5 +1,8 @@
 # 15.3.2019
 * Rajoitettu valinta lomakkeella.
+* Uusittu ilmoitus päättyvästä hakuajasta
+* Listattuna vain haut joissa hakukierros käynnissä
+* Hakemuslistauksen sivutus
 
 # 15.2.2019
 * Excelin luonti valituista kysymyksistä (8fd1b473-fd03-4ae5-8da4-0bc4cfd53d24)
