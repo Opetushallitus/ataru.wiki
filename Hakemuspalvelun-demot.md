@@ -1,3 +1,7 @@
+# 12.4.2019
+* Muokkausnäkymässä näkyvä infoteksti joka sisältää hakijan henkilöoidin
+* Hakukohdekohtaiset muistiinpanot
+
 # 15.3.2019
 * Rajoitettu valinta lomakkeella. [lomake](https://virkailija.untuvaopintopolku.fi/lomake-editori/editor/a5ea34f2-f51f-42f3-81d8-3e56686991bd)
 * Uusittu ilmoitus päättyvästä hakuajasta [lomake](https://hahtuvaopintopolku.fi/hakemus/haku/1.2.246.562.29.70000333388?lang=fi)
