@@ -1,5 +1,5 @@
 # 12.4.2019
-* Muokkausnäkymässä näkyvä infoteksti joka sisältää hakijan henkilöoidin
+* Muokkausnäkymässä näkyvä infoteksti joka sisältää hakijan henkilöoidin [henkilö OID](https://virkailija.testiopintopolku.fi/lomake-editori/applications/search?application-key=1.2.246.562.11.00000000000000183848&term=150750-9540)
 * Hakukohdekohtaiset muistiinpanot
 
 # 15.3.2019
