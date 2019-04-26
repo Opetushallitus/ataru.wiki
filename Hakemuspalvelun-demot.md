@@ -1,3 +1,9 @@
+# 26.4.2019
+* Hetussa ei plussaa
+* Autocomplete poistettu
+* Komponentin piilotus
+* Numeerisen arvon rajaus
+
 # 12.4.2019
 * Muokkausnäkymässä näkyvä infoteksti joka sisältää hakijan henkilöoidin [OID](https://virkailija.testiopintopolku.fi/lomake-editori/applications/search?application-key=1.2.246.562.11.00000000000000183848&term=150750-9540)
 * Hakukohdekohtaiset muistiinpanot [haku](https://virkailija.testiopintopolku.fi/lomake-editori/applications/haku/1.2.246.562.29.92384231418?application-key=1.2.246.562.11.00000000000000081415&ensisijaisesti=false)
