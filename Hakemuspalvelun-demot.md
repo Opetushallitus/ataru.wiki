@@ -1,5 +1,5 @@
 # 26.4.2019
-* Hetussa ei plussaa
+* Hetussa ei plussaa (esim 010199+951N)
 * Autocomplete poistettu
 * Komponentin piilotus
 * Numeerisen arvon rajaus
