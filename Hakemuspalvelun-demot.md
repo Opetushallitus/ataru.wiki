@@ -1,7 +1,7 @@
-# 23.5.2019
+# 24.5.2019
 * Liitteen lataaminen hakemuksen muokkausnäkymästä [hakemus](https://virkailija.testiopintopolku.fi/lomake-editori/api/applications/1.2.246.562.11.00000000000000278524/modify)
 * Koodistoa käyttävät kysymyksen eroteltu
-* Hakemuslistauksen vakio järjestys aakkosittain
+* Hakemuslistauksen vakiojärjestys aakkosittain
 * Hetu tai syntymäaika hakemuslistauksessa
 * Automaattinen hakukelpoisuus -rajain vain jos toiminto käytössä hakukohteessa
 * Uusi liitekäsittelymerkintä Myöhässä
