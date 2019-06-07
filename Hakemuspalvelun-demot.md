@@ -1,3 +1,7 @@
+# 7.6.2019
+* Sähköpostiosoitteen uusi ohjeteksti [lomake](https://testiopintopolku.fi/hakemus/haku/1.2.246.562.29.70000333388?lang=fi)
+* Automaattinen ei maksuvelvollinen -päättely [hakemus](https://virkailija.testiopintopolku.fi/lomake-editori/applications/search?application-key=1.2.246.562.11.00000000000000278527&term=24.09.1989)
+
 # 24.5.2019
 * Liitteen lataaminen hakemuksen muokkausnäkymästä [hakemus](https://virkailija.testiopintopolku.fi/lomake-editori/api/applications/1.2.246.562.11.00000000000000278524/modify)
 * Koodistoa käyttävät kysymyksen eroteltu
