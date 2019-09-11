@@ -1,6 +1,6 @@
 # 13.6.2019
 * Kysymyksen tai osion lukitseminen editorissa
-** Lukitun kysymyksen kopiointi
+    * Lukitun kysymyksen kopiointi
 * Erityisen tunnisteen omaava kysymys
 * Hakukohdekohtaiset vastausvaihtoehdot
 * Lakkautetut koodiarvot vastausvaihtoehtoina
