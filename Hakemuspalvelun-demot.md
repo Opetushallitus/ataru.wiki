@@ -1,3 +1,10 @@
+# 13.6.2019
+* Kysymyksen tai osion lukitseminen editorissa
+** Lukitun kysymyksen kopiointi
+* Erityisen tunnisteen omaava kysymys
+* Hakukohdekohtaiset vastausvaihtoehdot
+* Lakkautetut koodiarvot vastausvaihtoehtoina
+
 # 7.6.2019
 * Sähköpostiosoitteen uusi ohjeteksti [lomake](https://testiopintopolku.fi/hakemus/haku/1.2.246.562.29.70000333388?lang=fi)
 * Automaattinen ei maksuvelvollinen -päättely [hakemus](https://virkailija.testiopintopolku.fi/lomake-editori/applications/search?application-key=1.2.246.562.11.00000000000000278527&term=24.09.1989)
