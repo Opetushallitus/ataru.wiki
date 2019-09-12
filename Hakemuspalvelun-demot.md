@@ -2,8 +2,8 @@
 * Kysymyksen tai osion lukitseminen editorissa [lomake](https://virkailija.testiopintopolku.fi/lomake-editori/editor/fc47234d-a2c6-4d1e-99f3-4c25f033b370)
     * Lukitun kysymyksen kopiointi
 * Erityisen tunnisteen omaava kysymys
-* Hakukohdekohtaiset vastausvaihtoehdot
 * Lakkautetut koodiarvot vastausvaihtoehtoina
+* Hakukohdekohtaiset vastausvaihtoehdot [lomake](https://virkailija.testiopintopolku.fi/lomake-editori/editor/b973a9e8-3774-41cf-b062-4335d5073a08)
 
 # 7.6.2019
 * Sähköpostiosoitteen uusi ohjeteksti [lomake](https://testiopintopolku.fi/hakemus/haku/1.2.246.562.29.70000333388?lang=fi)
