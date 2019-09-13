@@ -1,4 +1,8 @@
-# 13.6.2019
+# 13.9.2019
+* Virkailijan organisaatiotieto muutoshistoriaan
+    * [hakemus](https://virkailija.testiopintopolku.fi/lomake-editori/applications/search?application-key=1.2.246.562.11.00000000000000280533&term=020202A0202)
+    * [virkailijan organisaatiot](https://virkailija.testiopintopolku.fi/henkilo-ui/omattiedot)
+* Korjattu infotekstin linkki [lomake](https://testiopintopolku.fi/hakemus/183bd46d-7276-4aaf-9540-333def9f5685?lang=fi)
 * Kysymyksen tai osion lukitseminen editorissa [lomake](https://virkailija.testiopintopolku.fi/lomake-editori/editor/fc47234d-a2c6-4d1e-99f3-4c25f033b370)
     * Lukitun kysymyksen kopiointi
 * Erityisen tunnisteen omaava kysymys
