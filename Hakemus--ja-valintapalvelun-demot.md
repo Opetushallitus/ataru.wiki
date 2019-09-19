@@ -1,3 +1,6 @@
+# 20.9.2019
+* Hakemuspalvelun virkailijanäkymän liitteiden esikatselutoiminnallisuuden työversion esittely
+
 # 13.9.2019
 * Virkailijan organisaatiotieto muutoshistoriaan
     * [hakemus](https://virkailija.testiopintopolku.fi/lomake-editori/applications/search?application-key=1.2.246.562.11.00000000000000280533&term=020202A0202)
