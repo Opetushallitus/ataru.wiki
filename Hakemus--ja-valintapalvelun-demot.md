@@ -1,3 +1,7 @@
+# 4.10.2019
+* Hakemuspalvelun virkailijanäkymän liitepyyntöjen käsittelyjen tiloihin päivitys
+  * [haku](https://virkailija.untuvaopintopolku.fi/lomake-editori/applications/haku/1.2.246.562.29.21093535819?ensisijaisesti=false)
+
 # 27.9.2019
 * Hakemuspalvelun virkailijanäkymän liitteiden esikatselutoiminnallisuuden uusien ominaisuuksien esittely
   * [hakemus](https://virkailija.hahtuvaopintopolku.fi/lomake-editori/applications/search?term=1.2.246.562.11.00000000000000070989)
