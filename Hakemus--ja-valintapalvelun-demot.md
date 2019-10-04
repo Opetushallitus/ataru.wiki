@@ -1,6 +1,8 @@
 # 4.10.2019
 * Hakemuspalvelun virkailijanäkymän liitepyyntöjen käsittelyjen tiloihin päivitys
   * [haku](https://virkailija.testiopintopolku.fi/lomake-editori/applications/haku/1.2.246.562.29.66593343719)
+* Valintapisteiden näkyminen Oma Opintopolussa
+  * [Proto, korkeakoulut](https://www.figma.com/proto/ThZ56qz4iXcGDjnvp99wOR/Valintapisteiden-n%C3%A4kyminen?node-id=0%3A2&viewport=355%2C641%2C0.125&scaling=min-zoom)
 
 # 27.9.2019
 * Hakemuspalvelun virkailijanäkymän liitteiden esikatselutoiminnallisuuden uusien ominaisuuksien esittely
