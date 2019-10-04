@@ -4,7 +4,7 @@
 * Valintapisteiden näkyminen Oma Opintopolussa
   * [proto, korkeakoulut](https://www.figma.com/proto/ThZ56qz4iXcGDjnvp99wOR/Valintapisteiden-n%C3%A4kyminen?node-id=0%3A2&viewport=355%2C641%2C0.125&scaling=min-zoom)
 * Valintapalvelun operaatioiden tekeminen Hakemuspalvelussa
-  * [proto] https://reaktor.invisionapp.com/share/EVTVZWNJPFS#/383581928_valinta01
+  * prototyyppi: https://reaktor.invisionapp.com/share/EVTVZWNJPFS#/383581928_valinta01
 
 # 27.9.2019
 * Hakemuspalvelun virkailijanäkymän liitteiden esikatselutoiminnallisuuden uusien ominaisuuksien esittely
