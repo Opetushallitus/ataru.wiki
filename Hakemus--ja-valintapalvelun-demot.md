@@ -1,3 +1,6 @@
+# 11.10.2019 
+* Käsittelymerkintöjen käyttäminen laskennassa 
+
 # 4.10.2019
 * Hakemuspalvelun virkailijanäkymän liitepyyntöjen käsittelyjen tiloihin päivitys
   * [haku](https://virkailija.testiopintopolku.fi/lomake-editori/applications/haku/1.2.246.562.29.66593343719)
