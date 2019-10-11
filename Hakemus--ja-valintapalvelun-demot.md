@@ -1,5 +1,6 @@
 # 11.10.2019 
 * Käsittelymerkintöjen käyttäminen laskennassa 
+* Palautepalvelun ensimmäinen versio hakemuspalveluun
 
 # 4.10.2019
 * Hakemuspalvelun virkailijanäkymän liitepyyntöjen käsittelyjen tiloihin päivitys
