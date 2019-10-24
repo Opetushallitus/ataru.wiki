@@ -15,7 +15,7 @@
   * Etsi kohta "Suomalaisella ammattikorkeakoulututkinnolla"
   * Klikkaa "Lisää liite", ja valitse PDF-tiedosto
   * Paina yläpalkista "Tallenna muutokset"
-  * Mene takaisin [hakemukseen](https://virkailija.testiopintopolku.fi/lomake-editori/applications/haku/1.2.246.562.29.66593343719?attachment-state-filter=not-checked%2Cchecked%2Cincomplete-attachment%2Coverdue%2Cno-requirements&ensisijaisesti=false&term=1.2.246.562.11.00000000000000322667)
+  * Mene takaisin [hakemukseen](https://virkailija.testiopintopolku.fi/lomake-editori/applications/haku/1.2.246.562.29.66593343719?attachment-state-filter=not-checked%2Cchecked%2Cincomplete-attachment%2Coverdue%2Cno-requirements&ensisijaisesti=false&term=1.2.246.562.11.00000000000000322667) (lataa virkailijan sivu uudelleen tai avaa uusi välilehti)
   * Klikkaa auki liitepyynnöt
   * Klikkaa liitettä "Sota ja Rauha" -> PDF:n esikatselu näkyy
   
