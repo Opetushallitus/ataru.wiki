@@ -1,6 +1,6 @@
 # 25.10.2019
 * PDF-tiedostojen esikatselu, valmis hakemus
-  * [Hakemus jossa on liitteitä](https://virkailija.testiopintopolku.fi/lomake-editori/applications/haku/1.2.246.562.29.66593343719?application-key=1.2.246.562.11.00000000000000319469&ensisijaisesti=false)
+  * [Hakemus jossa on liitteitä](https://virkailija.testiopintopolku.fi/lomake-editori/applications/haku/1.2.246.562.29.66593343719?ensisijaisesti=false&term=1.2.246.562.24.49458884363)
   * Klikkaa oikealta alhaalta liitepyynnöt auki
   * Klikkaa liitettä "what_men_live_by_and_other_tales_by_graf_leo_tolstoy.pdf (89.6 kB)"
   * Esikatselu aukeaa
