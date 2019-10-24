@@ -4,7 +4,7 @@
   * Klikkaa oikealta alhaalta liitepyynnöt auki
   * Klikkaa liitettä "what_men_live_by_and_other_tales_by_graf_leo_tolstoy.pdf (89.6 kB)"
   * Esikatselu aukeaa
-  * Selaa sivuja alaspäin
+  * Skrollaa sivua alaspäin (näkyy 20 sivua)
   * Siirry liitteissä taaksepäin ylhäällä oikealla olevalla navigointinapilla (tekstitiedostolla ei esikatselua)
   * Siirry liitteissä taaksepäin ylhäällä oikealla olevalla navigointinapilla (kuvan esikatselu)
 * Liitteen lisäys ja PDF:n esikatselu
