@@ -1,3 +1,17 @@
+# 25.10.2019
+* PDF-tiedostojen esikatselu, valmis hakemus
+  * [Hakemus jossa on liitteitä](https://virkailija.testiopintopolku.fi/lomake-editori/applications/haku/1.2.246.562.29.66593343719?application-key=1.2.246.562.11.00000000000000319469&ensisijaisesti=false)
+  * Klikkaa oikealta alhaalta liitepyynnöt auki
+  * Klikkaa liitettä "what_men_live_by_and_other_tales_by_graf_leo_tolstoy.pdf (89.6 kB)"
+  * Esikatselu aukeaa
+  * Selaa sivuja alaspäin
+  * Siirry liitteissä taaksepäin ylhäällä oikealla olevalla navigointinapilla (tekstitiedostolla ei esikatselua)
+  * Siirry liitteissä taaksepäin ylhäällä oikealla olevalla navigointinapilla (kuvan esikatselu)
+* Liitteen lisäys ja PDF:n esikatselu
+  * Lataa [sota ja rauha.txt](http://www.gutenberg.org/cache/epub/45271/pg45271.txt)
+  * Avaa [PDF-muunnin](https://www.pdfconvertonline.com/txt-to-pdf-online.html) selaimessa, syötä siihen ladattu tekstitiedosto ja lataa tuloksena tuleva PDF-tiedosto
+  * 
+
 # 11.10.2019 
 * Käsittelymerkintöjen käyttäminen laskennassa 
 * Palautepalvelun ensimmäinen versio hakemuspalveluun
