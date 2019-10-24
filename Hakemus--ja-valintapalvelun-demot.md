@@ -10,8 +10,15 @@
 * Liitteen lisäys ja PDF:n esikatselu
   * Lataa [sota ja rauha.txt](http://www.gutenberg.org/cache/epub/45271/pg45271.txt)
   * Avaa [PDF-muunnin](https://www.pdfconvertonline.com/txt-to-pdf-online.html) selaimessa, syötä siihen ladattu tekstitiedosto ja lataa tuloksena tuleva PDF-tiedosto
-  * 
-
+  * Avaa [hakemus](https://virkailija.testiopintopolku.fi/lomake-editori/applications/haku/1.2.246.562.29.66593343719?attachment-state-filter=not-checked%2Cchecked%2Cincomplete-attachment%2Coverdue%2Cno-requirements&ensisijaisesti=false&term=1.2.246.562.11.00000000000000322667)
+  * Klikkaa oikealta alhaalta "Muokkaa hakemusta"
+  * Etsi kohta "Suomalaisella ammattikorkeakoulututkinnolla"
+  * Klikkaa "Lisää liite", ja valitse PDF-tiedosto
+  * Paina yläpalkista "Tallenna muutokset"
+  * Mene takaisin [hakemukseen](https://virkailija.testiopintopolku.fi/lomake-editori/applications/haku/1.2.246.562.29.66593343719?attachment-state-filter=not-checked%2Cchecked%2Cincomplete-attachment%2Coverdue%2Cno-requirements&ensisijaisesti=false&term=1.2.246.562.11.00000000000000322667)
+  * Klikkaa auki liitepyynnöt
+  * Klikkaa liitettä "Sota ja Rauha" -> PDF:n esikatselu näkyy
+  
 # 11.10.2019 
 * Käsittelymerkintöjen käyttäminen laskennassa 
 * Palautepalvelun ensimmäinen versio hakemuspalveluun
