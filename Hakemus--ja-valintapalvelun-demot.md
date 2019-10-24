@@ -1,12 +1,4 @@
 # 25.10.2019
-* PDF-tiedostojen esikatselu, valmis hakemus
-  * [Hakemus jossa on liitteitä](https://virkailija.testiopintopolku.fi/lomake-editori/applications/haku/1.2.246.562.29.66593343719?ensisijaisesti=false&term=1.2.246.562.24.49458884363)
-  * Klikkaa oikealta alhaalta liitepyynnöt auki
-  * Klikkaa liitettä "what_men_live_by_and_other_tales_by_graf_leo_tolstoy.pdf (89.6 kB)"
-  * Esikatselu aukeaa
-  * Skrollaa sivua alaspäin (näkyy 20 sivua)
-  * Siirry liitteissä taaksepäin ylhäällä oikealla olevalla navigointinapilla (tekstitiedostolla ei esikatselua)
-  * Siirry liitteissä taaksepäin ylhäällä oikealla olevalla navigointinapilla (kuvan esikatselu)
 * Liitteen lisäys ja PDF:n esikatselu
   * Lataa [sota ja rauha.txt](http://www.gutenberg.org/cache/epub/45271/pg45271.txt)
   * Avaa [PDF-muunnin](https://www.pdfconvertonline.com/txt-to-pdf-online.html) selaimessa, syötä siihen ladattu tekstitiedosto ja lataa tuloksena tuleva PDF-tiedosto
@@ -18,6 +10,14 @@
   * Mene takaisin [hakemukseen](https://virkailija.testiopintopolku.fi/lomake-editori/applications/haku/1.2.246.562.29.66593343719?attachment-state-filter=not-checked%2Cchecked%2Cincomplete-attachment%2Coverdue%2Cno-requirements&ensisijaisesti=false&term=1.2.246.562.11.00000000000000322667) (lataa virkailijan sivu uudelleen tai avaa uusi välilehti)
   * Klikkaa auki liitepyynnöt
   * Klikkaa liitettä "Sota ja Rauha" -> PDF:n esikatselu näkyy
+* (Varasuunnitelma, valmis PDF) PDF-tiedostojen esikatselu, valmis hakemus
+  * [Hakemus jossa on liitteitä](https://virkailija.testiopintopolku.fi/lomake-editori/applications/haku/1.2.246.562.29.66593343719?ensisijaisesti=false&term=1.2.246.562.24.49458884363)
+  * Klikkaa oikealta alhaalta liitepyynnöt auki
+  * Klikkaa liitettä "what_men_live_by_and_other_tales_by_graf_leo_tolstoy.pdf (89.6 kB)"
+  * Esikatselu aukeaa
+  * Skrollaa sivua alaspäin (näkyy 20 sivua)
+  * Siirry liitteissä taaksepäin ylhäällä oikealla olevalla navigointinapilla (tekstitiedostolla ei esikatselua)
+  * Siirry liitteissä taaksepäin ylhäällä oikealla olevalla navigointinapilla (kuvan esikatselu)
   
 # 11.10.2019 
 * Käsittelymerkintöjen käyttäminen laskennassa 
