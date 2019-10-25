@@ -3,8 +3,10 @@
   * Lataa [sota ja rauha.txt](http://www.gutenberg.org/cache/epub/45271/pg45271.txt)
   * Avaa [PDF-muunnin](https://www.pdfconvertonline.com/txt-to-pdf-online.html) selaimessa, syötä siihen ladattu tekstitiedosto ja lataa tuloksena tuleva PDF-tiedosto
   * (*vaihtoehtoisesti*: lataa [esimerkki-pdf täältä](https://css4.pub/2015/textbook/somatosensory.pdf) )
-  * Avaa [hakemus](https://virkailija.testiopintopolku.fi/lomake-editori/applications/haku/1.2.246.562.29.66593343719?attachment-state-filter=not-checked%2Cchecked%2Cincomplete-attachment%2Coverdue%2Cno-requirements&ensisijaisesti=false&term=1.2.246.562.11.00000000000000322667)
-  * Klikkaa oikealta alhaalta "Muokkaa hakemusta"
+  * [Muokkaa hakemusta](https://virkailija.testiopintopolku.fi/lomake-editori/api/applications/1.2.246.562.11.00000000000000322667/modify)
+    (Tai virkailija:
+    * Avaa [hakemus](https://virkailija.testiopintopolku.fi/lomake-editori/applications/haku/1.2.246.562.29.66593343719?attachment-state-filter=not-checked%2Cchecked%2Cincomplete-attachment%2Coverdue%2Cno-requirements&ensisijaisesti=false&term=1.2.246.562.11.00000000000000322667)
+    * Klikkaa oikealta alhaalta "Muokkaa hakemusta")
   * Etsi kohta "Suomalaisella ammattikorkeakoulututkinnolla"
   * Klikkaa "Lisää liite", ja valitse PDF-tiedosto
   * Paina yläpalkista "Tallenna muutokset"
