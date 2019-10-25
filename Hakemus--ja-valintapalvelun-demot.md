@@ -1,4 +1,4 @@
-# 25.10.2019
+# 25.10.2019 https://connect.funet.fi/prz3uxpwv5ks/
 * Liitteen lisäys ja PDF:n esikatselu
   * Lataa [sota ja rauha.txt](http://www.gutenberg.org/cache/epub/45271/pg45271.txt)
   * Avaa [PDF-muunnin](https://www.pdfconvertonline.com/txt-to-pdf-online.html) selaimessa, syötä siihen ladattu tekstitiedosto ja lataa tuloksena tuleva PDF-tiedosto
@@ -22,11 +22,11 @@
   * Siirry liitteissä taaksepäin ylhäällä oikealla olevalla navigointinapilla (tekstitiedostolla ei esikatselua)
   * Siirry liitteissä taaksepäin ylhäällä oikealla olevalla navigointinapilla (kuvan esikatselu)
   
-# 11.10.2019 
+# 11.10.2019 https://connect.funet.fi/plft05y2fuer/
 * Käsittelymerkintöjen käyttäminen laskennassa 
 * Palautepalvelun ensimmäinen versio hakemuspalveluun
-
-# 4.10.2019
+ 
+# 4.10.2019 https://connect.funet.fi/p3d2p9wych99/
 * Hakemuspalvelun virkailijanäkymän liitepyyntöjen käsittelyjen tiloihin päivitys
   * [haku](https://virkailija.testiopintopolku.fi/lomake-editori/applications/haku/1.2.246.562.29.66593343719)
 * Valintapisteiden näkyminen Oma Opintopolussa
@@ -34,14 +34,14 @@
 * Valintapalvelun operaatioiden tekeminen Hakemuspalvelussa
   * prototyyppi: https://reaktor.invisionapp.com/share/EVTVZWNJPFS#/383581928_valinta01
 
-# 27.9.2019
+# 27.9.2019 https://connect.funet.fi/pvkx9qfjtnt1/
 * Hakemuspalvelun virkailijanäkymän liitteiden esikatselutoiminnallisuuden uusien ominaisuuksien esittely
   * [hakemus](https://virkailija.hahtuvaopintopolku.fi/lomake-editori/applications/search?term=1.2.246.562.11.00000000000000070989)
 
-# 20.9.2019
+# 20.9.2019  https://connect.funet.fi/pzi10brhh7ws/
 * Hakemuspalvelun virkailijanäkymän liitteiden esikatselutoiminnallisuuden työversion esittely
 
-# 13.9.2019
+# 13.9.2019 https://connect.funet.fi/pk5y14q5bktq/, 
 * Virkailijan organisaatiotieto muutoshistoriaan
     * [hakemus](https://virkailija.testiopintopolku.fi/lomake-editori/applications/search?application-key=1.2.246.562.11.00000000000000280533&term=020202A0202)
     * [virkailijan organisaatiot](https://virkailija.testiopintopolku.fi/henkilo-ui/omattiedot)
