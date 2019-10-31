@@ -1,5 +1,8 @@
+# 1.11.2019
+* Liitepyyntökohtainen deadline [hakemus](https://virkailija.hahtuvaopintopolku.fi/lomake-editori/applications/search?term=1.2.246.562.11.00000000000000081500)
+
 # 25.10.2019 
-*https://connect.funet.fi/prz3uxpwv5ks/
+* https://connect.funet.fi/prz3uxpwv5ks/
 * Liitteen lisäys ja PDF:n esikatselu
   * Lataa [sota ja rauha.txt](http://www.gutenberg.org/cache/epub/45271/pg45271.txt)
   * Avaa [PDF-muunnin](https://www.pdfconvertonline.com/txt-to-pdf-online.html) selaimessa, syötä siihen ladattu tekstitiedosto ja lataa tuloksena tuleva PDF-tiedosto
