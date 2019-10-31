@@ -1,5 +1,7 @@
 # 1.11.2019
-* Liitepyyntökohtainen deadline [hakemus](https://virkailija.hahtuvaopintopolku.fi/lomake-editori/applications/search?term=1.2.246.562.11.00000000000000081500)
+* Liitepyyntökohtainen deadline
+** [hakemus](https://virkailija.hahtuvaopintopolku.fi/lomake-editori/applications/search?term=1.2.246.562.11.00000000000000081500)
+** [hakijan muokkauslinkki](https://hahtuvaopintopolku.fi/hakemus?modify=4MmB_SOjOpJBJTdTfq4IvRU_RmQXmRiPVoKVqIwTDQZyVw)
 
 # 25.10.2019 
 * https://connect.funet.fi/prz3uxpwv5ks/
