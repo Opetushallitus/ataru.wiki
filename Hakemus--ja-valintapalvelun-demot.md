@@ -1,8 +1,10 @@
 # 8.11.2019
+*8.11 https://connect.funet.fi/pkivsatyvi4w/
 * VTKU-6: mahdollisuus täyttää hylkäyksen syy erillishaussa
   * [Valintojen toteuttaminen](https://virkailija.testiopintopolku.fi/valintalaskenta-ui/app/index.html#/haku/1.2.246.562.29.86197271827/hakukohde/1.2.246.562.20.971817191510/erillishaku)
 
 # 1.11.2019
+*1.11 https://connect.funet.fi/pjs3kgw6er91/
 * Liitepyyntökohtainen deadline
   * [hakemus](https://virkailija.hahtuvaopintopolku.fi/lomake-editori/applications/search?term=1.2.246.562.11.00000000000000081500)
   * [hakijan muokkauslinkki](https://hahtuvaopintopolku.fi/hakemus?modify=4MmB_SOjOpJBJTdTfq4IvRU_RmQXmRiPVoKVqIwTDQZyVw)
