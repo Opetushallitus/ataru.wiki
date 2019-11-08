@@ -1,3 +1,6 @@
+# 8.11.2019
+* VTKU-6: mahdollisuus täyttää hylkäyksen syy erillishaussa ([valintojen toteuttaminen](https://virkailija.testiopintopolku.fi/valintalaskenta-ui/app/index.html#/haku/1.2.246.562.29.86197271827/hakukohde/1.2.246.562.20.971817191510/erillishaku))
+
 # 1.11.2019
 * Liitepyyntökohtainen deadline
   * [hakemus](https://virkailija.hahtuvaopintopolku.fi/lomake-editori/applications/search?term=1.2.246.562.11.00000000000000081500)
