@@ -1,3 +1,9 @@
+# 22.11.2019
+* VTKU-94: saavutettava HTML-muotoinen hyväksymiskirje korkeakoulujen syksyn 2019 yhteishakuun.
+  * [Valintojen toteuttamisnäkymä](https://virkailija.testiopintopolku.fi/valintalaskenta-ui/app/index.html#/haku/1.2.246.562.29.13444604212/yhteisvalinnanhallinta)
+  * [Suomenkielinen hyväksymiskirje (saavutettava HTML)](https://virkailija.testiopintopolku.fi/viestintapalvelu/api/v1/reporting/letter?id=35903556)
+  * [Suomenkielinen hyväksymiskirje](PDF)](https://virkailija.testiopintopolku.fi/viestintapalvelu/api/v1/reporting/letter?id=35902964)
+
 # 8.11.2019
 *8.11 https://connect.funet.fi/pkivsatyvi4w/
 * VTKU-6: mahdollisuus täyttää hylkäyksen syy erillishaussa
