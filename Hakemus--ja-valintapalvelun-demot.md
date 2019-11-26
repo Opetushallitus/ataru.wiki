@@ -1,3 +1,8 @@
+# 26.11.2019
+* Ehdollisesti hyväksyttävissä osana hakemusten käsittelyä
+  * [Hakemus](https://virkailija.untuvaopintopolku.fi/lomake-editori/applications/hakukohde/1.2.246.562.20.40115753457?application-key=1.2.246.562.11.00000000000000135434&ensisijaisesti=false)
+  * [Ensimmäinen hakutoive, jossa ehdollinen valinta](https://virkailija.untuvaopintopolku.fi/valintalaskenta-ui/app/index.html#/haku/1.2.246.562.29.70000333388/hakukohde/1.2.246.562.20.16384541898/sijoitteluntulos)
+
 # 22.11.2019
 * VTKU-94: saavutettava HTML-muotoinen hyväksymiskirje korkeakoulujen syksyn 2019 yhteishakuun.
   * [Valintojen toteuttamisnäkymä](https://virkailija.testiopintopolku.fi/valintalaskenta-ui/app/index.html#/haku/1.2.246.562.29.13444604212/yhteisvalinnanhallinta)
