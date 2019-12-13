@@ -1,3 +1,9 @@
+# 13.12.2019
+
+* Valintojen toteuttaminen hakemuspalvelussa ammatillisissa jatkuvissa hauissa ja KK-erillishauissa
+  * [Valintalaskenta](https://virkailija.testiopintopolku.fi/valintalaskenta-ui/app/index.html#/haku/1.2.246.562.29.89284287409/hakukohde/1.2.246.562.20.89331151905/erillishaku)
+  * [Hakemuspalvelu](https://virkailija.testiopintopolku.fi/lomake-editori/applications/search?term=1.2.246.562.11.00000000000000049541)
+
 # 26.11.2019
 * Ehdollisesti hyväksyttävissä osana hakemusten käsittelyä
   * [Hakemus](https://virkailija.untuvaopintopolku.fi/lomake-editori/applications/hakukohde/1.2.246.562.20.40115753457?application-key=1.2.246.562.11.00000000000000135434&ensisijaisesti=false)
