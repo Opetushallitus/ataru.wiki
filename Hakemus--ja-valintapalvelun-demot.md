@@ -1,3 +1,8 @@
+# 24.1.2020
+
+* Kevytvalinnan hylkäyksen syy -painikkeen ulkoasu [hakemus](https://virkailija.testiopintopolku.fi/lomake-editori/applications/search?term=1.2.246.562.11.00000000000000084347)
+* [HLE-1093](https://jira.oph.ware.fi/jira/browse/HLE-1093) Ehdollisesti hyväksyttävissä -tieto hakemuspalvelun Excel-tiedostoon [hakemus](https://virkailija.testiopintopolku.fi/lomake-editori/applications/hakukohde/1.2.246.562.20.62077877272?application-key=1.2.246.562.11.00000000000000316669&ensisijaisesti=false)
+
 # 13.12.2019
 
 * Valintojen toteuttaminen hakemuspalvelussa ammatillisissa jatkuvissa hauissa ja KK-erillishauissa
