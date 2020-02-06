@@ -1,3 +1,9 @@
+# 7.2.2020
+
+* Ei lasketa valintatapajonoa annetun päivämäärän jälkeen [VTKU-129](https://jira.oph.ware.fi/jira/browse/VTKU-129)
+  * [Valintojen toteuttaminen](https://virkailija.testiopintopolku.fi/valintalaskenta-ui/app/index.html#/haku/1.2.246.562.29.66593343719/hakukohde/1.2.246.562.20.833675974210/pistesyotto)
+  * [Valintaperusteiden mallinnus](https://virkailija.testiopintopolku.fi/valintaperusteet-ui/app/index.html#/hakukohde/1.2.246.562.20.833675974210)
+
 # 24.1.2020
 
 * Kevytvalinnan hylkäyksen syy -painikkeen ulkoasu ([hakemus](https://virkailija.testiopintopolku.fi/lomake-editori/applications/search?term=1.2.246.562.11.00000000000000084347))
