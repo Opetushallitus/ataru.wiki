@@ -1,3 +1,8 @@
+# 21.2.2020
+
+* Näytetään jonokohtaisten tulostietojen pisteet hakijalle omatsivut -palvelussa
+  * [Valintojen toteuttaminen](https://virkailija.testiopintopolku.fi/valintalaskenta-ui/app/index.html#/haku/1.2.246.562.29.70000333388/henkiloittain/1.2.246.562.11.00000000000000256839/henkilotiedot/id_1.2.246.562.11.00000000000000256839#id_1.2.246.562.11.00000000000000256839)
+
 # 7.2.2020
 
 * Ei lasketa valintatapajonoa annetun päivämäärän jälkeen [VTKU-129](https://jira.oph.ware.fi/jira/browse/VTKU-129)
