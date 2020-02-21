@@ -1,7 +1,8 @@
 # 21.2.2020
 
 * Näytetään jonokohtaisten tulostietojen pisteet hakijalle omatsivut -palvelussa
-  * [Valintojen toteuttaminen](https://virkailija.testiopintopolku.fi/valintalaskenta-ui/app/index.html#/haku/1.2.246.562.29.70000333388/henkiloittain/1.2.246.562.11.00000000000000256839/henkilotiedot/id_1.2.246.562.11.00000000000000256839#id_1.2.246.562.11.00000000000000256839)
+  * [Valintojen toteuttaminen #1](https://virkailija.testiopintopolku.fi/valintalaskenta-ui/app/index.html#/haku/1.2.246.562.29.70000333388/henkiloittain/1.2.246.562.11.00000000000000256839/henkilotiedot/id_1.2.246.562.11.00000000000000256839#id_1.2.246.562.11.00000000000000256839)
+  * [Valintojen toteuttaminen #2](https://virkailija.testiopintopolku.fi/valintalaskenta-ui/app/index.html#/haku/1.2.246.562.29.70000333388/henkiloittain/1.2.246.562.11.00000000000000242757/henkilotiedot/id_1.2.246.562.11.00000000000000242757#id_1.2.246.562.11.00000000000000242757)
 
 # 7.2.2020
 
