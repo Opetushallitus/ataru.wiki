@@ -1,3 +1,6 @@
+# 6.3.2020
+* Hakemusten rajaaminen liitepyynnön käsittelymerkinnällä
+
 # 21.2.2020
 
 * Näytetään jonokohtaisten tulostietojen pisteet hakijalle omatsivut -palvelussa
