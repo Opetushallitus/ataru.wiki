@@ -1,4 +1,4 @@
-# 19.3.2020
+# 20.3.2020
 
 * Ehdollinen hyväksyntä usealla hakukohteella
   * [Hakemus](https://virkailija.testiopintopolku.fi/lomake-editori/applications/haku/1.2.246.562.29.13162281318?application-key=1.2.246.562.11.00000000000000349709&ensisijaisesti=false)
