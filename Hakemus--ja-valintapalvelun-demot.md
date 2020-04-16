@@ -1,3 +1,7 @@
+# 17.4.2020
+
+* Liitetiedostojen tiedostonnimien merkistöjen korjaus [HLE-1185](https://jira.oph.ware.fi/jira/browse/HLE-1185)
+
 # 3.4.2020
 
 * Hakemuksen passivoinnin esto, jos hakemuksella on jokin valinnan tulos
