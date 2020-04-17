@@ -1,6 +1,10 @@
 # 17.4.2020
 
 * Liitetiedostojen tiedostonnimien merkistöjen korjaus [HLE-1185](https://jira.oph.ware.fi/jira/browse/HLE-1185)
+  * [Lomake, tiedostonnimet eivät korjaannu](https://untuvaopintopolku.fi/hakemus/7baa7ce6-8430-4a55-b301-d758120f8ad5?lang=fi)
+  * [Hakemus, tiedostonnimessä erikoismerkkejä, ei korjaannu](https://virkailija.untuvaopintopolku.fi/lomake-editori/applications/7baa7ce6-8430-4a55-b301-d758120f8ad5?application-key=1.2.246.562.11.00000000000000399812&ensisijaisesti=false)
+  * [Lomake, erikoismerkit korjaantuvat](https://hahtuvaopintopolku.fi/hakemus/b2315685-5c07-4f2a-9ffe-da074f5b942a?lang=fi)
+  * [Jätetyt hakemukset, erikoismerkit korjaantuvat](https://virkailija.hahtuvaopintopolku.fi/lomake-editori/applications/b2315685-5c07-4f2a-9ffe-da074f5b942a?ensisijaisesti=false)
 
 # 3.4.2020
 
