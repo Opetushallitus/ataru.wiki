@@ -12,7 +12,9 @@
   * Hahtuva-ympäristö (ei julkinen)
     * [Hakemuspalvelu](https://virkailija.hahtuvaopintopolku.fi/lomake-editori/applications/haku/1.2.246.562.29.627594458110?ensisijaisesti=false)
     * [Valintojen toteuttaminen](https://virkailija.hahtuvaopintopolku.fi/valintalaskenta-ui/app/index.html#/haku/1.2.246.562.29.627594458110/hakukohde/1.2.246.562.20.31472514517/erillishaku)
-  * QA-ympäristö (linkit julkaistaan, kun asennus on tehty)
+  * QA-ympäristö
+    * [Hakemuspalvelu](https://virkailija.testiopintopolku.fi/lomake-editori/applications/haku/1.2.246.562.29.627594458110?ensisijaisesti=false)
+    * [Valintojen toteuttaminen](https://virkailija.testiopintopolku.fi/valintalaskenta-ui/app/index.html#/haku/1.2.246.562.29.627594458110/hakukohde/1.2.246.562.20.31472514517/erillishaku)
 
 # 20.3.2020
 
