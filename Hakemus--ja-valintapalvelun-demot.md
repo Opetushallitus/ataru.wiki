@@ -1,3 +1,8 @@
+# 15.5.2020
+* Lisäkysymykset kysymysryhmässä
+  * [Lomake]()
+  * [Hakemuksen käsittely](https://virkailija.testiopintopolku.fi/lomake-editori/applications/search?term=240989-065T)
+
 # 17.4.2020
 
 * Liitetiedostojen tiedostonnimien merkistöjen korjaus [HLE-1185](https://jira.oph.ware.fi/jira/browse/HLE-1185)
