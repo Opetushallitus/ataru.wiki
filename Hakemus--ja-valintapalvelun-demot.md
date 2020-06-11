@@ -1,3 +1,7 @@
+# 12.6.2020
+* Painikkeet, yksi valittavissa: vastausvaihtoehdot koodistosta
+* Lisäkysymys tekstikentälle
+
 # 15.5.2020
 * Lisäkysymykset kysymysryhmässä
   * [Lomake](https://virkailija.testiopintopolku.fi/lomake-editori/editor/ce1d92f1-4d9e-4fdf-8800-01a7199236be)
