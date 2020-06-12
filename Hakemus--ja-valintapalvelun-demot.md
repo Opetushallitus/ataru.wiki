@@ -1,6 +1,6 @@
 # 12.6.2020
-* Painikkeet, yksi valittavissa: vastausvaihtoehdot koodistosta
-* Lisäkysymys tekstikentälle
+* Hakemuspalvelu: Painikkeet, yksi valittavissa: vastausvaihtoehdot koodistosta
+* Hakemuspalvelu: Lisäkysymys tekstikentälle
 
 # 15.5.2020
 * Lisäkysymykset kysymysryhmässä
