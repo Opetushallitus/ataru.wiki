@@ -1,3 +1,6 @@
+# 26.6.2020
+* Hakemuspalvelu: Lisäkysymys arvon perusteella tekstikentälle
+
 # 12.6.2020
 * Hakemuspalvelu: Painikkeet, yksi valittavissa: vastausvaihtoehdot koodistosta
 * Hakemuspalvelu: Lisäkysymys tekstikentälle
