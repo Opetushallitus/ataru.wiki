@@ -1,3 +1,21 @@
+# 21.8.2020
+* Hakemuspalvelu: Monivalintakysymyksen vastausarvon perusteella suodatus
+  * Käsitelläään hakua [Ammattiopisto Tavastia jatkuva haku pt 2020, 11.3.-19.4.2020](https://virkailija.testiopintopolku.fi/lomake-editori/applications/haku/1.2.246.562.29.80272956394?ensisijaisesti=false)
+  * [Hakija muokkaa hakemustaan](https://virkailija.testiopintopolku.fi/lomake-editori/applications/haku/1.2.246.562.29.80272956394?application-key=1.2.246.562.11.00000000000000570455&ensisijaisesti=false&term=) => Muokkaa
+  * Uutela-Testi, Jonathan
+  * Haetko oppisopimuskoulutukseen? => Kyllä
+  * Mikäli oppisopimus ei jostain syystä toteudu, haluatko siitä huolimatta hakea koulutukseen? => Ei
+  * Lähetä hakemus
+  * Mennään suodattamaan oppisopimuskysymyksillä [hakemusten käsittelyssä](https://virkailija.testiopintopolku.fi/lomake-editori/applications/haku/1.2.246.562.29.80272956394?ensisijaisesti=false)
+  * Rajaa hakemuksia (177)
+  * "KYSYMYS / LIITEPYYNTÖ"
+  * "oppisopimus" => "Haetko oppisopimuskoulutukseen?" => "Kyllä"
+  * "Ota käyttöön" => löytyy kaksi hakemusta, myös Uutela-Testi
+  * Rajaa uudestaan kysymyksellä "Mikäli oppisopimus ei jostain syystä toteudu, haluatko siitä huolimatta hakea koulutukseen? => Ei"
+  * => Vain Uutela löytyy
+  * Haku on käytössä vain monivalintatyyppisille kysymyksille (alasvetovalikot, painikkeet ym) riippumatta siitä, tulevatko vastausvaihtoehdot lomakkeelta vai koodistosta.
+  * Rajaukseen voi laittaa vain yhden kysymyksen, mutta monta vastausvaihtoehtoa
+
 # 26.6.2020
 * Hakemuspalvelu: Lisäkysymys arvon perusteella tekstikentälle
 
