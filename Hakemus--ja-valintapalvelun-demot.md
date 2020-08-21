@@ -15,6 +15,7 @@
   * => Vain Uutela löytyy
   * Haku on käytössä vain monivalintatyyppisille kysymyksille (alasvetovalikot, painikkeet ym) riippumatta siitä, tulevatko vastausvaihtoehdot lomakkeelta vai koodistosta.
   * Rajaukseen voi laittaa vain yhden kysymyksen, mutta monta vastausvaihtoehtoa
+  * Huom: jos haun syöttökenttä toimii huonosti, kannattaa varmistaa, että on uusi selainversio käytössä. Ainakin vanhalla Microsoft Edge -selaimella oli ongelmia.
 
 # 26.6.2020
 * Hakemuspalvelu: Lisäkysymys arvon perusteella tekstikentälle
