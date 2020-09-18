@@ -2,7 +2,6 @@
 
 * Hakemusten käsittely: jos kevyt valinta käytössä, niin näytettävä kevyt valinta-tiedot suodatussarakkeessa
   * [Kevyt valinta käytössä kaikilla haun hakukohteilla](https://virkailija.testiopintopolku.fi/lomake-editori/applications/haku/1.2.246.562.29.35456084439?ensisijaisesti=false)
-  * [Kevyt valinta ja valintakäsittelymerkintä haussa](https://virkailija.testiopintopolku.fi/lomake-editori/applications/haku/1.2.246.562.29.48834455023?ensisijaisesti=false)
   * [Valintakäsittelymerkintä kaikilla haun hakukohteilla](https://virkailija.testiopintopolku.fi/lomake-editori/applications/haku/1.2.246.562.29.59888772437?ensisijaisesti=false)
 
 # 21.8.2020
