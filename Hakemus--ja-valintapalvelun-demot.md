@@ -1,3 +1,6 @@
+# 30.10.2020
+* Uudessa tarjonnassa luodun haun asetusten asettaminen [uudella käyttöliittymällä](https://virkailija.testiopintopolku.fi/hakukohderyhmapalvelu/haun-asetukset?hakuOid=1.2.246.562.29.00000000000000000114)
+
 # 18.9.2020
 
 * Hakemusten käsittely: jos kevyt valinta käytössä, niin näytettävä kevyt valinta-tiedot suodatussarakkeessa
